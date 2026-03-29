@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+opencv-python
+face_recognition
+numpy
+python-multipart
+sqlalchemy
+pydantic
+openpyxl
+setuptools<81
+python-dotenv
